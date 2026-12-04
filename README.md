@@ -11,7 +11,7 @@ This module depends upon basic knowledge of Express, MongoDB , HTML, and CSS.
 This app is deployed on render.com, but if you want to run in locally, first clone the repo.
 
 ```
-git clone https://github.com/MUIabk/TakeNotes.git
+git clone https://github.com/rakeshchennu0987/TakeNotes.git
 ```
 
 You can run it using:
@@ -22,4 +22,4 @@ npm start
 
 ## Author
 
-Aayan Borah Kalita
+Rakesh Chennu
